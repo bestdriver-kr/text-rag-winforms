@@ -1,6 +1,0 @@
-﻿{
-  "folder": "C:\\Users\\Unknown\\Downloads\\\uBE44\uC5FC\uC218\uC220\uD6C4\uC720\uC99D",
-  "model": "gemma3:12b",
-  "provider": "Ollama",
-  "base_url": "http://localhost:11434"
-}
